@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sqlalchemy-bigquery
-  version: "1.17.3"
+  version: "1.19.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 7927c8fd17b7adb76da058fc6494626b124e0f6d011bdce8c477c77352b24889
+  sha256: 778a0f29046b6ef575a1450c3687a46b51552f4cec8d7c8ff5b3743b9341f553
 
 build:
   number: 0
